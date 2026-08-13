@@ -1,6 +1,6 @@
 {
   "name": "@dmytromykhailiuk/preact-injectable",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Dependency injection for Preact — bind @dmytromykhailiuk/injectable to the component tree. Hierarchical container modules via context, plus a fully-typed useInject hook. No decorators.",
   "type": "module",
   "sideEffects": false,
@@ -90,5 +90,5 @@
   "bugs": {
     "url": "https://github.com/dmytromykhailiuk/preact-injectable/issues"
   },
-  "homepage": "https://github.com/dmytromykhailiuk/preact-injectable#readme"
+  "homepage": "https://dmytromykhailiuk.github.io/preact-injectable/"
 }
